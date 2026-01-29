@@ -1,5 +1,7 @@
 # IMU-Based Fall Detection Device for Elderly Support (STM32)
 
+[![Fall detection demo](https://img.youtube.com/vi/arZBYArGw9g/0.jpg)](https://www.youtube.com/watch?v=arZBYArGw9g)
+
 ## Task
 
 **Fall Detection for Elderly Support**  
